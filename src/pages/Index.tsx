@@ -1,13 +1,21 @@
-import Hero from "@/components/Hero";
-import Features from "@/components/Features";
-import Footer from "@/components/Footer";
+import Navigation from "@/components/Navigation";
+import MassageHero from "@/components/MassageHero";
+import About from "@/components/About";
+import Services from "@/components/Services";
+import Pricing from "@/components/Pricing";
+import Contact from "@/components/Contact";
+import MassageFooter from "@/components/MassageFooter";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
-      <Hero />
-      <Features />
-      <Footer />
+      <Navigation />
+      <MassageHero />
+      <About />
+      <Services />
+      <Pricing />
+      <Contact />
+      <MassageFooter />
     </div>
   );
 };

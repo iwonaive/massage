@@ -8,40 +8,41 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 36 33% 97%;
+    --foreground: 30 25% 25%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 30 25% 25%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 30 25% 25%;
 
-    --primary: 250 84% 54%;
+    --primary: 30 20% 50%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 250 100% 70%;
+    
+    --secondary: 90 20% 60%;
+    --secondary-foreground: 30 25% 25%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 36 30% 92%;
+    --muted-foreground: 30 15% 45%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 280 85% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 90 25% 55%;
+    --accent-foreground: 30 25% 25%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 250 84% 54%;
+    --border: 36 25% 88%;
+    --input: 36 25% 88%;
+    --ring: 30 20% 50%;
 
-    --radius: 0.75rem;
+    --radius: 0.5rem;
 
-    --gradient-hero: linear-gradient(135deg, hsl(250 84% 54%) 0%, hsl(280 85% 60%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(250 100% 99%) 100%);
-    --shadow-glow: 0 0 40px hsl(250 100% 70% / 0.3);
+    --gradient-hero: linear-gradient(135deg, hsla(30, 20%, 50%, 0.95) 0%, hsla(90, 25%, 55%, 0.9) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(36 33% 97%) 0%, hsl(90 30% 95%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(36 40% 98%) 100%);
+    --shadow-soft: 0 4px 20px hsla(30, 20%, 50%, 0.08);
+    --shadow-hover: 0 8px 30px hsla(30, 20%, 50%, 0.12);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --sidebar-background: 0 0% 98%;
@@ -62,38 +63,39 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 30 20% 12%;
+    --foreground: 36 30% 92%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 30 22% 15%;
+    --card-foreground: 36 30% 92%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 30 22% 15%;
+    --popover-foreground: 36 30% 92%;
 
-    --primary: 250 100% 70%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-    --primary-glow: 250 100% 80%;
+    --primary: 30 25% 60%;
+    --primary-foreground: 30 20% 12%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 90 20% 25%;
+    --secondary-foreground: 36 30% 92%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 30 20% 18%;
+    --muted-foreground: 36 20% 65%;
 
-    --accent: 280 85% 70%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 90 25% 45%;
+    --accent-foreground: 36 30% 92%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 250 100% 70%;
+    --border: 30 20% 22%;
+    --input: 30 20% 22%;
+    --ring: 30 25% 60%;
 
-    --gradient-hero: linear-gradient(135deg, hsl(250 100% 70%) 0%, hsl(280 85% 70%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(222.2 84% 4.9%) 0%, hsl(250 50% 10%) 100%);
-    --shadow-glow: 0 0 40px hsl(250 100% 70% / 0.2);
+    --gradient-hero: linear-gradient(135deg, hsla(30, 25%, 60%, 0.95) 0%, hsla(90, 25%, 45%, 0.9) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(30 20% 12%) 0%, hsl(90 25% 15%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(30 22% 15%) 0%, hsl(30 25% 18%) 100%);
+    --shadow-soft: 0 4px 20px hsla(0, 0%, 0%, 0.3);
+    --shadow-hover: 0 8px 30px hsla(0, 0%, 0%, 0.4);
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -112,5 +114,12 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
   }
 }
