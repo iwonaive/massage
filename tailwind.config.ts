@@ -14,8 +14,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        serif: ['Lora', 'serif'],
-        sans: ['Montserrat', 'sans-serif'],
+        sans: ['Roboto', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

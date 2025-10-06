@@ -39,7 +39,7 @@ const Services = () => {
     <section id="services" className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Oferta usług
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
@@ -58,7 +58,7 @@ const Services = () => {
                 <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                   <service.icon className="h-7 w-7 text-primary" />
                 </div>
-                <CardTitle className="text-xl font-serif">{service.title}</CardTitle>
+                <CardTitle className="text-xl">{service.title}</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription className="text-base leading-relaxed">

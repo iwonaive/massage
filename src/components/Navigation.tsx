@@ -11,14 +11,16 @@ const Navigation = () => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-card/95 backdrop-blur-md border-b border-border shadow-soft">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Massage & Therapy Logo" className="h-14 w-14" />
-            <div className="font-serif text-xl font-semibold text-foreground">
+            <div className="bg-background p-2 rounded-full shadow-md">
+              <img src={logo} alt="Massage & Therapy Logo" className="h-12 w-12" />
+            </div>
+            <div className="text-lg font-medium text-foreground">
               Massage & Therapy<br />
-              <span className="text-base font-normal text-muted-foreground">Michał Papis</span>
+              <span className="text-sm font-normal text-primary">Michał Papis</span>
             </div>
           </div>
           

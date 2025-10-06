@@ -23,7 +23,7 @@ const About = () => {
     <section id="about" className="py-24 bg-gradient-subtle">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-center mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
             O mnie
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-12"></div>

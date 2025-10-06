@@ -54,7 +54,7 @@ const Pricing = () => {
     <section id="pricing" className="py-24 bg-gradient-subtle">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Cennik
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
@@ -79,7 +79,7 @@ const Pricing = () => {
                 </div>
               )}
               <CardHeader className="text-center pb-4">
-                <CardTitle className="text-xl font-serif mb-2">{option.name}</CardTitle>
+                <CardTitle className="text-xl mb-2">{option.name}</CardTitle>
                 <div className="mb-2">
                   <span className="text-4xl font-bold text-primary">{option.price}</span>
                   <span className="text-muted-foreground ml-2">PLN</span>

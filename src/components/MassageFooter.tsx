@@ -10,7 +10,7 @@ const MassageFooter = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="font-serif text-xl font-semibold mb-4">
+            <h3 className="text-xl font-semibold mb-4">
               Massage & Therapy<br />Michał Papis
             </h3>
             <p className="text-muted-foreground mb-4">

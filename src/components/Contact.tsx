@@ -62,7 +62,7 @@ const Contact = () => {
     <section id="contact" className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Kontakt
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
@@ -75,7 +75,7 @@ const Contact = () => {
           {/* Contact Form */}
           <Card className="shadow-soft">
             <CardHeader>
-              <CardTitle className="font-serif text-2xl">Wyślij wiadomość</CardTitle>
+              <CardTitle className="text-2xl">Wyślij wiadomość</CardTitle>
               <CardDescription>Wypełnij formularz, a odezwę się najszybciej jak to możliwe</CardDescription>
             </CardHeader>
             <CardContent>
