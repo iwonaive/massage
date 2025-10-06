@@ -31,7 +31,7 @@ const MassageHero = () => {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in [animation-delay:600ms]">
             <Button size="lg" asChild>
-              <a href="https://booksy.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
                 <Calendar className="mr-2 h-5 w-5" />
                 Umów wizytę online
               </a>

@@ -80,7 +80,7 @@ const MassageFooter = () => {
               <p>00-000 Warszawa</p>
             </div>
             <Button asChild size="sm">
-              <a href="https://booksy.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
                 <Calendar className="mr-2 h-4 w-4" />
                 Umów wizytę w Booksy
               </a>
