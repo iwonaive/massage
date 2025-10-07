@@ -170,8 +170,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Adres</h3>
-                    <p className="text-muted-foreground">ul. Przykładowa 123</p>
-                    <p className="text-muted-foreground">00-000 Warszawa</p>
+                    <p className="text-muted-foreground">Racławicka 46/63</p>
+                    <p className="text-muted-foreground">02-644 Warszawa, Mokotów</p>
                   </div>
                 </div>
               </CardContent>
@@ -184,10 +184,11 @@ const Contact = () => {
                     <Clock className="h-6 w-6 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Godziny otwarcia</h3>
-                    <p className="text-muted-foreground">Poniedziałek - Piątek: 8:00 - 20:00</p>
-                    <p className="text-muted-foreground">Sobota: 9:00 - 15:00</p>
-                    <p className="text-muted-foreground">Niedziela: Zamknięte</p>
+                    <h3 className="font-semibold mb-1">Udogodnienia</h3>
+                    <p className="text-muted-foreground">• Parking dostępny</p>
+                    <p className="text-muted-foreground">• Wi-Fi</p>
+                    <p className="text-muted-foreground">• Płatności kartą</p>
+                    <p className="text-muted-foreground">• Dostęp dla niepełnosprawnych</p>
                   </div>
                 </div>
               </CardContent>
@@ -200,14 +201,14 @@ const Contact = () => {
           <Card className="overflow-hidden shadow-soft">
             <CardContent className="p-0">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.2158118684144!2d21.012228776907286!3d52.22967597198011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc8c0b0b0001%3A0x0!2zNTLCsDEzJzQ2LjgiTiAyMcKwMDAnNTIuMCJF!5e0!3m2!1spl!2spl!4v1234567890123"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2444.8738897!2d20.9847!3d52.2045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecd6b2fb69e2f%3A0x2c8c1c05d08d29f7!2sRac%C5%82awicka%2046%2C%2002-644%20Warszawa!5e0!3m2!1spl!2spl!4v1234567890123"
                 width="100%"
                 height="400"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Lokalizacja gabinetu"
+                title="Lokalizacja gabinetu - Racławicka 46/63, Warszawa Mokotów"
               />
             </CardContent>
           </Card>

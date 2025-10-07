@@ -30,16 +30,16 @@ const About = () => {
           
           <div className="text-center mb-16">
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
-              Jestem dyplomowanym fizjoterapeutą z pasją do pomagania ludziom w powrocie do 
-              pełnej sprawności i zdrowia. Moje podejście do terapii opiera się na głębokiej 
-              wiedzy medycznej, wieloletnim doświadczeniu oraz indywidualnym traktowaniu 
+              Jestem dyplomowanym fizjoterapeutą, który w pełni skupia się na znalezieniu przyczyny 
+              problemu i dąży do jego rozwiązania, a nie tylko chwilowej ulgi. Moje podejście opiera 
+              się na kompleksowej analizie ciała i indywidualnym dopasowaniu terapii do potrzeb 
               każdego pacjenta.
             </p>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Specjalizuję się w masażu leczniczym i terapii manualnej, łącząc sprawdzone 
-              techniki z nowoczesnym podejściem do rehabilitacji. Moim celem jest nie tylko 
-              złagodzenie objawów, ale przede wszystkim znalezienie i leczenie przyczyny 
-              dolegliwości.
+              Specjalizuję się w masażu leczniczym, terapii manualnej oraz różnorodnych technikach 
+              masażu - od relaksacyjnych po terapeutyczne. Moim celem jest profesjonalna pomoc, która 
+              przynosi trwałe rezultaty i poprawę jakości życia. Zapraszam do gabinetu na Mokotowie, 
+              gdzie każda wizyta odbywa się w przyjaznej atmosferze.
             </p>
           </div>
 
