@@ -8,41 +8,41 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 36 35% 88%;
-    --foreground: 30 40% 15%;
+    --background: 40 35% 92%;
+    --foreground: 210 20% 15%;
 
-    --card: 36 30% 95%;
-    --card-foreground: 30 40% 15%;
+    --card: 40 30% 96%;
+    --card-foreground: 210 20% 15%;
 
-    --popover: 36 30% 95%;
-    --popover-foreground: 30 40% 15%;
+    --popover: 40 30% 96%;
+    --popover-foreground: 210 20% 15%;
 
-    --primary: 30 45% 35%;
-    --primary-foreground: 36 25% 95%;
+    --primary: 120 20% 45%;
+    --primary-foreground: 40 30% 98%;
     
-    --secondary: 90 40% 40%;
-    --secondary-foreground: 36 25% 95%;
+    --secondary: 25 70% 65%;
+    --secondary-foreground: 210 20% 15%;
 
-    --muted: 36 25% 75%;
-    --muted-foreground: 30 35% 30%;
+    --muted: 40 25% 75%;
+    --muted-foreground: 210 15% 35%;
 
-    --accent: 90 50% 45%;
-    --accent-foreground: 36 25% 95%;
+    --accent: 160 30% 35%;
+    --accent-foreground: 40 30% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 36 30% 70%;
-    --input: 36 30% 70%;
-    --ring: 30 45% 35%;
+    --border: 40 25% 80%;
+    --input: 40 25% 80%;
+    --ring: 120 20% 45%;
 
     --radius: 0.5rem;
 
-    --gradient-hero: linear-gradient(135deg, hsla(30, 45%, 35%, 0.95) 0%, hsla(90, 50%, 45%, 0.9) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(36 35% 88%) 0%, hsl(90 35% 85%) 100%);
-    --gradient-card: linear-gradient(135deg, hsl(36 30% 95%) 0%, hsl(36 35% 90%) 100%);
-    --shadow-soft: 0 4px 20px hsla(30, 45%, 35%, 0.15);
-    --shadow-hover: 0 8px 30px hsla(30, 45%, 35%, 0.25);
+    --gradient-hero: linear-gradient(135deg, hsla(160, 30%, 35%, 0.95) 0%, hsla(120, 20%, 45%, 0.9) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(40 35% 92%) 0%, hsl(40 30% 88%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(40 30% 96%) 0%, hsl(40 35% 93%) 100%);
+    --shadow-soft: 0 4px 20px hsla(120, 20%, 35%, 0.15);
+    --shadow-hover: 0 8px 30px hsla(120, 20%, 35%, 0.25);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --sidebar-background: 0 0% 98%;
@@ -63,37 +63,37 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 30 35% 10%;
-    --foreground: 36 30% 92%;
+    --background: 210 25% 12%;
+    --foreground: 40 30% 92%;
 
-    --card: 30 30% 12%;
-    --card-foreground: 36 30% 92%;
+    --card: 210 20% 15%;
+    --card-foreground: 40 30% 92%;
 
-    --popover: 30 30% 12%;
-    --popover-foreground: 36 30% 92%;
+    --popover: 210 20% 15%;
+    --popover-foreground: 40 30% 92%;
 
-    --primary: 30 55% 50%;
-    --primary-foreground: 30 35% 10%;
+    --primary: 120 25% 55%;
+    --primary-foreground: 210 25% 12%;
 
-    --secondary: 90 45% 30%;
-    --secondary-foreground: 36 30% 92%;
+    --secondary: 25 75% 70%;
+    --secondary-foreground: 210 25% 12%;
 
-    --muted: 30 30% 15%;
-    --muted-foreground: 36 20% 65%;
+    --muted: 210 20% 20%;
+    --muted-foreground: 40 20% 65%;
 
-    --accent: 90 50% 40%;
-    --accent-foreground: 36 30% 92%;
+    --accent: 160 30% 40%;
+    --accent-foreground: 40 30% 92%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 30 30% 20%;
-    --input: 30 30% 20%;
-    --ring: 30 55% 50%;
+    --border: 210 20% 25%;
+    --input: 210 20% 25%;
+    --ring: 120 25% 55%;
 
-    --gradient-hero: linear-gradient(135deg, hsla(30, 55%, 50%, 0.95) 0%, hsla(90, 50%, 40%, 0.9) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(30 35% 10%) 0%, hsl(90 35% 12%) 100%);
-    --gradient-card: linear-gradient(135deg, hsl(30 30% 12%) 0%, hsl(30 35% 15%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsla(160, 30%, 30%, 0.95) 0%, hsla(120, 25%, 40%, 0.9) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(210 25% 12%) 0%, hsl(210 20% 15%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(210 20% 15%) 0%, hsl(210 20% 18%) 100%);
     --shadow-soft: 0 4px 20px hsla(0, 0%, 0%, 0.4);
     --shadow-hover: 0 8px 30px hsla(0, 0%, 0%, 0.5);
     --sidebar-background: 240 5.9% 10%;
