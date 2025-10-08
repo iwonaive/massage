@@ -10,9 +10,9 @@ const MassageHero = () => {
         <img 
           src={heroImage} 
           alt="Massage therapy background with bamboo and stones" 
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover brightness-110"
         />
-        <div className="absolute inset-0 bg-gradient-hero" />
+        <div className="absolute inset-0 bg-gradient-to-b from-accent/40 via-accent/50 to-accent/60" />
       </div>
 
       {/* Content */}
