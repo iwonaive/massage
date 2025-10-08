@@ -15,8 +15,8 @@ const Navigation = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
-            <div className="bg-accent/50 backdrop-blur-sm p-3 rounded-full shadow-md border-2 border-accent-foreground/20 flex items-center justify-center w-24 h-24">
-              <img src={logo} alt="Massage & Therapy Logo" className="h-20 w-20" />
+            <div className="bg-accent/50 backdrop-blur-sm p-3 rounded-full shadow-md border-2 border-accent-foreground/20 flex items-center justify-center w-[116px] h-[116px]">
+              <img src={logo} alt="Massage & Therapy Logo" className="h-[100px] w-[100px]" />
             </div>
             <div className="text-lg font-medium text-accent-foreground text-center">
               Massage & Therapy
