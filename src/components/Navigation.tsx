@@ -16,40 +16,40 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
             <div className="bg-[hsl(30,35%,25%)] p-2 rounded-full shadow-md">
-              <img src={logo} alt="Massage & Therapy Logo" className="h-12 w-12" />
+              <img src={logo} alt="Massage & Therapy Logo" className="h-16 w-16" />
             </div>
-            <div className="text-lg font-medium text-accent-foreground">
-              Massage & Therapy<br />
-              <span className="text-sm font-light text-accent-foreground/90">Michał Papis</span>
+            <div className="text-lg font-medium text-accent-foreground text-center">
+              Massage & Therapy
+              <div className="text-sm font-light text-accent-foreground/90 -mt-0.5">Michał Papis</div>
             </div>
           </div>
           
           <div className="hidden md:flex items-center gap-8">
             <button 
               onClick={() => scrollToSection('about')}
-              className="text-sm font-medium text-accent-foreground/80 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
             >
               O mnie
             </button>
             <button 
               onClick={() => scrollToSection('services')}
-              className="text-sm font-medium text-accent-foreground/80 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
             >
               Usługi
             </button>
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="text-sm font-medium text-accent-foreground/80 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
             >
               Cennik
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
-              className="text-sm font-medium text-accent-foreground/80 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
             >
               Kontakt
             </button>
-            <Button size="sm" variant="secondary" asChild>
+            <Button size="sm" variant="secondary" className="font-bold" asChild>
               <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
                 <Calendar className="mr-2 h-4 w-4" />
                 Zarezerwuj wizytę
