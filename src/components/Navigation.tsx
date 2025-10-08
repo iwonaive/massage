@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Calendar } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo-new.png";
 
 const Navigation = () => {
   const scrollToSection = (id: string) => {
@@ -16,7 +16,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
             <div className="bg-accent/50 backdrop-blur-sm p-2 rounded-full shadow-md border-2 border-accent-foreground/20 flex items-center justify-center w-20 h-20">
-              <span className="text-5xl font-bold text-accent-foreground">M</span>
+              <img src={logo} alt="Massage & Therapy Logo" className="h-16 w-16" />
             </div>
             <div className="text-lg font-medium text-accent-foreground text-center">
               Massage & Therapy
