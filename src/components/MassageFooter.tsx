@@ -74,7 +74,7 @@ const MassageFooter = () => {
           <div>
             <h4 className="font-semibold mb-4">Kontakt</h4>
             <div className="space-y-2 text-muted-foreground mb-6">
-              <p>+48 123 456 789</p>
+              <p>+48 603 058 308</p>
               <p>kontakt@massagepapis.pl</p>
               <p>Żaryna 7</p>
               <p>Warszawa</p>

@@ -140,7 +140,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Telefon</h3>
-                    <p className="text-muted-foreground">+48 123 456 789</p>
+                    <p className="text-muted-foreground">+48 603 058 308</p>
                     <p className="text-sm text-muted-foreground mt-1">Pon-Pt: 8:00 - 20:00</p>
                   </div>
                 </div>
