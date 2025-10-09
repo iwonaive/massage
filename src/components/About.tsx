@@ -30,16 +30,16 @@ const About = () => {
           
           <div className="text-center mb-16">
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
-              Jestem dyplomowanym fizjoterapeutą, który w pełni skupia się na znalezieniu przyczyny 
-              problemu i dąży do jego rozwiązania, a nie tylko chwilowej ulgi. Moje podejście opiera 
-              się na kompleksowej analizie ciała i indywidualnym dopasowaniu terapii do potrzeb 
-              każdego pacjenta.
+              Absolwent Warszawskiego Uniwersytetu Medycznego. Magister Fizjoterapii z 10 letnim doświadczeniem w masażu. Doświadczenie zdobywałem pracując w przychodni na Oddziale Rehabilitacji, Day SPA oraz w Ośrodku Przygotowań Olimpijskich w Spale.
+            </p>
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
+              Wiedzę zdobyta na uczelni ciagle poszerzam uczestnicząc w kursach i szkoleniach.
+            </p>
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
+              Masaże dostosowuje do Pacjenta, a nie do nazwy masażu, co oznacza mniej więcej tyle, że często łącze techniki różnych masaży podczas jednej sesji tak aby uzyskać jak najlepszy efekt terapeutyczny.
             </p>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Specjalizuję się w masażu leczniczym, terapii manualnej oraz różnorodnych technikach 
-              masażu - od relaksacyjnych po terapeutyczne. Moim celem jest profesjonalna pomoc, która 
-              przynosi trwałe rezultaty i poprawę jakości życia. Zapraszam do gabinetu na Mokotowie, 
-              gdzie każda wizyta odbywa się w przyjaznej atmosferze.
+              Jeśli jest taka potrzeba chętnie informuje o ćwiczeniach, które wykonywane systematycznie mogą podtrzymać efekty terapii lub zadziałać profilaktycznie.
             </p>
           </div>
 
