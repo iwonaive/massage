@@ -39,7 +39,7 @@ const MassageHero = () => {
             <Button 
               variant="outline" 
               size="lg"
-              className="font-bold"
+              className="font-bold text-primary-foreground border-primary-foreground/50 hover:bg-primary-foreground hover:text-accent transition-colors"
               onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Sprawdź usługi
