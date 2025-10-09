@@ -76,8 +76,8 @@ const MassageFooter = () => {
             <div className="space-y-2 text-muted-foreground mb-6">
               <p>+48 603 058 308</p>
               <p>kontakt@massagepapis.pl</p>
-              <p>Żaryna 7</p>
-              <p>Warszawa</p>
+              <p>Stanisława Żaryna 7</p>
+              <p>02-593 Warszawa</p>
             </div>
             <Button asChild size="sm">
               <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">

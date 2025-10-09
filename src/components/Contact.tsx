@@ -141,7 +141,6 @@ const Contact = () => {
                   <div>
                     <h3 className="font-semibold mb-1">Telefon</h3>
                     <p className="text-muted-foreground">+48 603 058 308</p>
-                    <p className="text-sm text-muted-foreground mt-1">Pon-Pt: 8:00 - 20:00</p>
                   </div>
                 </div>
               </CardContent>
@@ -156,7 +155,6 @@ const Contact = () => {
                   <div>
                     <h3 className="font-semibold mb-1">Email</h3>
                     <p className="text-muted-foreground">kontakt@massagepapis.pl</p>
-                    <p className="text-sm text-muted-foreground mt-1">Odpowiedź w ciągu 24h</p>
                   </div>
                 </div>
               </CardContent>
@@ -170,8 +168,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Adres</h3>
-                    <p className="text-muted-foreground">Żaryna 7</p>
-                    <p className="text-muted-foreground">Warszawa</p>
+                    <p className="text-muted-foreground">Stanisława Żaryna 7</p>
+                    <p className="text-muted-foreground">02-593 Warszawa</p>
                   </div>
                 </div>
               </CardContent>

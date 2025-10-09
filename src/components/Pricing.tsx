@@ -105,7 +105,7 @@ const Pricing = () => {
             * Ceny mogą się różnić w zależności od indywidualnych potrzeb pacjenta
           </p>
           <p className="text-sm text-muted-foreground mt-2">
-            Pakiety zabiegów i karty MultiSport dostępne - zapytaj o szczegóły
+            Pakiety zabiegów dostępne - zapytaj o szczegóły
           </p>
         </div>
       </div>
