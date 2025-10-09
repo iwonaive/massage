@@ -33,7 +33,7 @@ const About = () => {
               Absolwent Warszawskiego Uniwersytetu Medycznego. Magister Fizjoterapii z 10 letnim doświadczeniem w masażu. Doświadczenie zdobywałem pracując w przychodni na Oddziale Rehabilitacji, Day SPA oraz w Ośrodku Przygotowań Olimpijskich w Spale.
             </p>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
-              Wiedzę zdobyta na uczelni ciagle poszerzam uczestnicząc w kursach i szkoleniach.
+              Wiedzę zdobytą na uczelni ciagle poszerzam uczestnicząc w kursach i szkoleniach.
             </p>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
               Masaże dostosowuje do Pacjenta, a nie do nazwy masażu, co oznacza mniej więcej tyle, że często łącze techniki różnych masaży podczas jednej sesji tak aby uzyskać jak najlepszy efekt terapeutyczny.
