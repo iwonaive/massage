@@ -26,7 +26,7 @@ All colors MUST be HSL.
     --muted: 40 25% 75%;
     --muted-foreground: 210 15% 35%;
 
-    --accent: 160 30% 35%;
+    --accent: 160 30% 30%;
     --accent-foreground: 40 30% 98%;
 
     --destructive: 0 84.2% 60.2%;
@@ -81,7 +81,7 @@ All colors MUST be HSL.
     --muted: 210 20% 20%;
     --muted-foreground: 40 20% 65%;
 
-    --accent: 160 30% 40%;
+    --accent: 160 30% 35%;
     --accent-foreground: 40 30% 92%;
 
     --destructive: 0 62.8% 30.6%;
