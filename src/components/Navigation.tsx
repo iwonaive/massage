@@ -77,25 +77,25 @@ const Navigation = () => {
           <div className="md:hidden pb-4 space-y-3">
             <button 
               onClick={() => scrollToSection('about')}
-              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
             >
               O mnie
             </button>
             <button 
               onClick={() => scrollToSection('services')}
-              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
             >
               Usługi
             </button>
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
             >
               Cennik
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
-              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
             >
               Kontakt
             </button>
