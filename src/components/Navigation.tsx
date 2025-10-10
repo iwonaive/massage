@@ -1,13 +1,17 @@
 import { Button } from "@/components/ui/button";
-import { Calendar } from "lucide-react";
+import { Calendar, Menu, X } from "lucide-react";
 import logo from "@/assets/logo-new.png";
+import { useState } from "react";
 
 const Navigation = () => {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
+    setMobileMenuOpen(false);
   };
 
   return (
@@ -24,6 +28,7 @@ const Navigation = () => {
             </div>
           </div>
           
+          {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
             <button 
               onClick={() => scrollToSection('about')}
@@ -56,7 +61,52 @@ const Navigation = () => {
               </a>
             </Button>
           </div>
+
+          {/* Mobile Menu Button */}
+          <button
+            className="md:hidden text-accent-foreground p-2"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label="Toggle menu"
+          >
+            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
         </div>
+
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <div className="md:hidden pb-4 space-y-3">
+            <button 
+              onClick={() => scrollToSection('about')}
+              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+            >
+              O mnie
+            </button>
+            <button 
+              onClick={() => scrollToSection('services')}
+              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+            >
+              Usługi
+            </button>
+            <button 
+              onClick={() => scrollToSection('pricing')}
+              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+            >
+              Cennik
+            </button>
+            <button 
+              onClick={() => scrollToSection('contact')}
+              className="block w-full text-left px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+            >
+              Kontakt
+            </button>
+            <Button size="sm" variant="secondary" className="font-bold w-full" asChild>
+              <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
+                <Calendar className="mr-2 h-4 w-4" />
+                Zarezerwuj wizytę
+              </a>
+            </Button>
+          </div>
+        )}
       </div>
     </nav>
   );
