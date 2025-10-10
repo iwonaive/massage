@@ -32,25 +32,25 @@ const Navigation = () => {
           <div className="hidden md:flex items-center gap-8">
             <button 
               onClick={() => scrollToSection('about')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:border hover:border-accent-foreground/30"
             >
               O mnie
             </button>
             <button 
               onClick={() => scrollToSection('services')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:border hover:border-accent-foreground/30"
             >
               Usługi
             </button>
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:border hover:border-accent-foreground/30"
             >
               Cennik
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-colors"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:border hover:border-accent-foreground/30"
             >
               Kontakt
             </button>
@@ -77,25 +77,25 @@ const Navigation = () => {
           <div className="md:hidden pb-4 space-y-3">
             <button 
               onClick={() => scrollToSection('about')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:border hover:border-accent-foreground/30"
             >
               O mnie
             </button>
             <button 
               onClick={() => scrollToSection('services')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:border hover:border-accent-foreground/30"
             >
               Usługi
             </button>
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:border hover:border-accent-foreground/30"
             >
               Cennik
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-colors"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:border hover:border-accent-foreground/30"
             >
               Kontakt
             </button>
