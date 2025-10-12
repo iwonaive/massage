@@ -32,25 +32,31 @@ const Navigation = () => {
           <div className="hidden md:flex items-center gap-8">
             <button 
               onClick={() => scrollToSection('about')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold transition-all px-3 py-1.5 rounded"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               O mnie
             </button>
             <button 
               onClick={() => scrollToSection('services')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold transition-all px-3 py-1.5 rounded"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               Usługi
             </button>
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold transition-all px-3 py-1.5 rounded"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               Cennik
             </button>
             <button 
+              onClick={() => scrollToSection('dodatkowe')}
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
+            >
+              Dodatkowe
+            </button>
+            <button 
               onClick={() => scrollToSection('contact')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold transition-all px-3 py-1.5 rounded"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               Kontakt
             </button>
@@ -77,25 +83,31 @@ const Navigation = () => {
           <div className="md:hidden pb-4 space-y-3">
             <button 
               onClick={() => scrollToSection('about')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold hover:bg-accent/50 rounded transition-all"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               O mnie
             </button>
             <button 
               onClick={() => scrollToSection('services')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold hover:bg-accent/50 rounded transition-all"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               Usługi
             </button>
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold hover:bg-accent/50 rounded transition-all"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               Cennik
             </button>
             <button 
+              onClick={() => scrollToSection('dodatkowe')}
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
+            >
+              Dodatkowe
+            </button>
+            <button 
               onClick={() => scrollToSection('contact')}
-              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:font-bold hover:bg-accent/50 rounded transition-all"
+              className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
               Kontakt
             </button>
