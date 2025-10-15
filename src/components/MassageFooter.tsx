@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Facebook, Instagram, Calendar } from "lucide-react";
+import { Calendar } from "lucide-react";
 
 const MassageFooter = () => {
   const currentYear = new Date().getFullYear();
@@ -10,7 +10,7 @@ const MassageFooter = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-xl font-semibold mb-4">
+            <h3 className="text-[22px] font-semibold mb-4">
               Massage & Therapy<br />Michał Papis
             </h3>
             <p className="text-muted-foreground mb-4">
@@ -19,22 +19,13 @@ const MassageFooter = () => {
             </p>
             <div className="flex gap-3">
               <a 
-                href="https://facebook.com" 
+                href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors"
-                aria-label="Facebook"
+                aria-label="Booksy"
               >
-                <Facebook className="h-5 w-5 text-primary" />
-              </a>
-              <a 
-                href="https://instagram.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram className="h-5 w-5 text-primary" />
+                <Calendar className="h-5 w-5 text-primary" />
               </a>
             </div>
           </div>
