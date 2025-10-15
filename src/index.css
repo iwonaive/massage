@@ -39,7 +39,7 @@ All colors MUST be HSL.
     --radius: 0.5rem;
 
     --gradient-hero: linear-gradient(135deg, hsla(160, 30%, 35%, 0.95) 0%, hsla(120, 20%, 45%, 0.9) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(40 35% 92%) 0%, hsl(40 30% 88%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(40 35% 87%) 0%, hsl(40 30% 83%) 100%);
     --gradient-card: linear-gradient(135deg, hsl(40 30% 96%) 0%, hsl(40 35% 93%) 100%);
     --shadow-soft: 0 4px 20px hsla(120, 20%, 35%, 0.15);
     --shadow-hover: 0 8px 30px hsla(120, 20%, 35%, 0.25);
@@ -92,7 +92,7 @@ All colors MUST be HSL.
     --ring: 120 25% 55%;
 
     --gradient-hero: linear-gradient(135deg, hsla(160, 30%, 30%, 0.95) 0%, hsla(120, 25%, 40%, 0.9) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(210 25% 12%) 0%, hsl(210 20% 15%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(210 25% 7%) 0%, hsl(210 20% 10%) 100%);
     --gradient-card: linear-gradient(135deg, hsl(210 20% 15%) 0%, hsl(210 20% 18%) 100%);
     --shadow-soft: 0 4px 20px hsla(0, 0%, 0%, 0.4);
     --shadow-hover: 0 8px 30px hsla(0, 0%, 0%, 0.5);
