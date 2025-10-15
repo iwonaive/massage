@@ -14,11 +14,16 @@ const Navigation = () => {
     setMobileMenuOpen(false);
   };
 
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setMobileMenuOpen(false);
+  };
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-accent backdrop-blur-md border-b border-accent/80 shadow-soft">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
-          <div className="flex items-center gap-3">
+          <button onClick={scrollToTop} className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
             <div className="bg-accent/50 backdrop-blur-sm p-3 rounded-full shadow-md border-2 border-accent-foreground/20 flex items-center justify-center w-[122px] h-[122px]">
               <img src={logo} alt="Massage & Therapy Logo" className="h-[105px] w-[105px]" />
             </div>
@@ -26,10 +31,10 @@ const Navigation = () => {
               Massage & Therapy
               <div className="text-sm font-light text-accent-foreground/90 -mt-0.5">Michał Papis</div>
             </div>
-          </div>
+          </button>
           
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-[15px]">
             <button 
               onClick={() => scrollToSection('about')}
               className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
@@ -80,7 +85,7 @@ const Navigation = () => {
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden pb-4 space-y-3">
+          <div className="md:hidden pb-4 space-y-[15px]">
             <button 
               onClick={() => scrollToSection('about')}
               className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
