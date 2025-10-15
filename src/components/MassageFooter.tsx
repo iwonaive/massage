@@ -67,10 +67,10 @@ const MassageFooter = () => {
             <div className="space-y-2 text-muted-foreground mb-6">
               <p>+48 603 058 308</p>
               <p>kontakt@massagepapis.pl</p>
-              <p>Stanisława Żaryna 7</p>
+              <p>Stanisława Żaryna 7 - unit 3</p>
               <p>02-593 Warszawa</p>
             </div>
-            <Button asChild size="sm">
+            <Button asChild size="sm" className="font-bold bg-green-800 hover:bg-green-900 text-white">
               <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
                 <Calendar className="mr-2 h-4 w-4" />
                 Umów wizytę w Booksy
