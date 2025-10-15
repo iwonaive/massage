@@ -1,6 +1,6 @@
 const Dodatkowe = () => {
   return (
-    <section id="dodatkowe" className="py-24 bg-secondary/25">
+    <section id="dodatkowe" className="py-24 bg-secondary/20">
       <div className="container mx-auto px-4">
         <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-foreground">
           Dodatkowe
