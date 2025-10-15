@@ -1,10 +1,13 @@
 const Dodatkowe = () => {
   return (
-    <section id="dodatkowe" className="py-24 bg-secondary/20">
+    <section id="dodatkowe" className="py-24 bg-secondary/15">
       <div className="container mx-auto px-4">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-foreground">
-          Dodatkowe
-        </h2>
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            Dodatkowe
+          </h2>
+          <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
+        </div>
         <div className="max-w-4xl mx-auto">
           <p className="text-lg text-muted-foreground leading-relaxed mb-6">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
