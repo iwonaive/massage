@@ -61,7 +61,7 @@ const Navigation = () => {
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
-              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
+              className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor] mr-[10px]"
             >
               Kontakt
             </button>
