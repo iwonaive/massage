@@ -1,10 +1,22 @@
 import { Button } from "@/components/ui/button";
 import { Calendar, Menu, X } from "lucide-react";
 import logo from "@/assets/logo-new.png";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 
 const Navigation = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const navRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (mobileMenuOpen && navRef.current && !navRef.current.contains(event.target as Node)) {
+        setMobileMenuOpen(false);
+      }
+    };
+
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [mobileMenuOpen]);
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -20,7 +32,7 @@ const Navigation = () => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-accent backdrop-blur-md border-b border-accent/80 shadow-soft">
+    <nav ref={navRef} className="fixed top-0 left-0 right-0 z-50 bg-accent backdrop-blur-md border-b border-accent/80 shadow-soft">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <button onClick={scrollToTop} className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
