@@ -168,7 +168,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Adres</h3>
-                    <p className="text-muted-foreground">Stanisława Żaryna 7 - u 3</p>
+                    <p className="text-muted-foreground">Stanisława Żaryna 7 u 3</p>
                     <p className="text-muted-foreground">wejście przez Quality House of Beauty</p>
                     <p className="text-muted-foreground">02-593 Warszawa</p>
                   </div>
