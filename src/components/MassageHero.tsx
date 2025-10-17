@@ -18,7 +18,7 @@ const MassageHero = () => {
       {/* Content */}
       <div className="container relative z-10 mx-auto px-4 py-32 text-center">
         <div className="max-w-4xl mx-auto">
-          <h1 className="mb-6 text-5xl md:text-7xl font-bold text-primary-foreground animate-fade-in">
+          <h1 className="mb-6 text-5xl md:text-7xl font-bold text-primary-foreground animate-fade-in whitespace-nowrap">
             Massage & Therapy
           </h1>
           <p className="text-3xl md:text-4xl text-primary-foreground/90 mb-4 animate-fade-in [animation-delay:200ms]">
