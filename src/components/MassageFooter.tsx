@@ -67,7 +67,7 @@ const MassageFooter = () => {
             <div className="space-y-2 text-muted-foreground mb-6">
               <p>+48 603 058 308</p>
               <p>kontakt@massagepapis.pl</p>
-              <p>Stanisława Żaryna 7 - unit 3</p>
+              <p>Stanisława Żaryna 7 - u 3</p>
               <p>02-593 Warszawa</p>
             </div>
             <Button asChild size="sm" className="font-bold hover:bg-green-800 hover:text-white px-[13px] py-[16px]">
