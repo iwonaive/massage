@@ -17,17 +17,6 @@ const MassageFooter = () => {
               Profesjonalna fizjoterapia i masaż leczniczy w sercu Warszawy.
               Indywidualne podejście do każdego pacjenta.
             </p>
-            <div className="flex gap-3">
-              <a 
-                href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors"
-                aria-label="Booksy"
-              >
-                <Calendar className="h-5 w-5 text-primary" />
-              </a>
-            </div>
           </div>
 
           {/* Quick Links */}
