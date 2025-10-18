@@ -59,9 +59,9 @@ const MassageFooter = () => {
               <p>02-593 Warszawa</p>
             </div>
             <div className="flex justify-center md:justify-start">
-              <Button asChild size="lg" className="md:size-sm font-bold hover:bg-green-800 hover:text-white px-6 py-5 md:px-[13px] md:py-[16px]">
+              <Button asChild className="font-bold hover:bg-green-800 hover:text-white px-8 py-6 md:px-[13px] md:py-[16px] text-[16px] md:text-sm">
                 <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
-                  <Calendar className="mr-2 h-4 w-4" />
+                  <Calendar className="mr-2 h-5 w-5 md:h-4 md:w-4" />
                   Umów wizytę w Booksy
                 </a>
               </Button>
