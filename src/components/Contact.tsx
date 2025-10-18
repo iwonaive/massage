@@ -17,25 +17,7 @@ const Contact = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
-          {/* Left side - Udogodnienia */}
-          <Card className="shadow-soft">
-            <CardContent className="pt-6">
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
-                  <Clock className="h-6 w-6 text-primary" />
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-1">Udogodnienia</h3>
-                  <p className="text-muted-foreground">• Parking dostępny</p>
-                  <p className="text-muted-foreground">• Wi-Fi</p>
-                  <p className="text-muted-foreground">• Płatności kartą</p>
-                  <p className="text-muted-foreground">• Dostęp dla niepełnosprawnych</p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-
-          {/* Right side - Telefon and Adres */}
+          {/* Left side - Telefon and Adres */}
           <div className="space-y-6">
             <Card className="shadow-soft">
               <CardContent className="pt-6">
@@ -67,6 +49,24 @@ const Contact = () => {
               </CardContent>
             </Card>
           </div>
+
+          {/* Right side - Udogodnienia */}
+          <Card className="shadow-soft">
+            <CardContent className="pt-6">
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                  <Clock className="h-6 w-6 text-primary" />
+                </div>
+                <div>
+                  <h3 className="font-semibold mb-1">Udogodnienia</h3>
+                  <p className="text-muted-foreground">• Parking dostępny</p>
+                  <p className="text-muted-foreground">• Wi-Fi</p>
+                  <p className="text-muted-foreground">• Płatności kartą</p>
+                  <p className="text-muted-foreground">• Dostęp dla niepełnosprawnych</p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
         </div>
 
         {/* Map */}
