@@ -18,7 +18,7 @@ const Contact = () => {
 
         <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
           {/* Left side - Telefon and Adres */}
-          <div className="space-y-6">
+          <div className="space-y-[19px]">
             <Card className="shadow-soft">
               <CardContent className="pt-6">
                 <div className="flex items-start gap-4">
