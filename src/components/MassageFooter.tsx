@@ -58,12 +58,14 @@ const MassageFooter = () => {
               <p>Stanisława Żaryna 7 u 3</p>
               <p>02-593 Warszawa</p>
             </div>
-            <Button asChild size="sm" className="font-bold hover:bg-green-800 hover:text-white px-[13px] py-[16px]">
-              <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
-                <Calendar className="mr-2 h-4 w-4" />
-                Umów wizytę w Booksy
-              </a>
-            </Button>
+            <div className="flex justify-center md:justify-start">
+              <Button asChild size="lg" className="md:size-sm font-bold hover:bg-green-800 hover:text-white px-6 py-5 md:px-[13px] md:py-[16px]">
+                <a href="https://booksy.com/pl-pl/228800_massage-therapy-michal-papis_masaz_3_warszawa#ba_s=seo" target="_blank" rel="noopener noreferrer">
+                  <Calendar className="mr-2 h-4 w-4" />
+                  Umów wizytę w Booksy
+                </a>
+              </Button>
+            </div>
           </div>
         </div>
 
