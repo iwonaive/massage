@@ -63,6 +63,9 @@ const Contact = () => {
                   <p className="text-muted-foreground">• Wi-Fi</p>
                   <p className="text-muted-foreground">• Płatności kartą</p>
                   <p className="text-muted-foreground">• Dostęp dla niepełnosprawnych</p>
+                  <p className="text-muted-foreground">• Klimatyzacja</p>
+                  <p className="text-muted-foreground">• Herbata/napoje</p>
+                  <p className="text-muted-foreground">• Muzyka relaksacyjna</p>
                 </div>
               </div>
             </CardContent>
