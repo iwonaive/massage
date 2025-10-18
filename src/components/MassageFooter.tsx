@@ -10,12 +10,12 @@ const MassageFooter = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-[22px] font-semibold mb-4">
+            <h3 className="text-[24px] md:text-[22px] font-semibold mb-4">
               Massage & Therapy<br />Michał Papis
             </h3>
             <p className="text-muted-foreground mb-4">
               Profesjonalna fizjoterapia i masaż leczniczy w sercu Warszawy.
-              Indywidualne podejście do każdego pacjenta.
+              Indywidualne podejście do każdego pacjenta. Najwyższa jakość świadczonych usług.
             </p>
           </div>
 
