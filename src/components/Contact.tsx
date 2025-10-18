@@ -1,62 +1,7 @@
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
-import { useToast } from "@/hooks/use-toast";
-import { z } from "zod";
-
-const contactSchema = z.object({
-  name: z.string().trim().min(1, "Imię jest wymagane").max(100, "Imię jest za długie"),
-  email: z.string().trim().email("Nieprawidłowy adres email").max(255, "Email jest za długi"),
-  phone: z.string().trim().min(9, "Numer telefonu jest za krótki").max(15, "Numer telefonu jest za długi"),
-  message: z.string().trim().min(10, "Wiadomość musi mieć minimum 10 znaków").max(1000, "Wiadomość jest za długa"),
-});
+import { Card, CardContent } from "@/components/ui/card";
+import { Phone, MapPin, Clock } from "lucide-react";
 
 const Contact = () => {
-  const { toast } = useToast();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    message: "",
-  });
-  const [errors, setErrors] = useState<Record<string, string>>({});
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    
-    try {
-      contactSchema.parse(formData);
-      setErrors({});
-      
-      // In production, this would send to a backend
-      toast({
-        title: "Wiadomość wysłana!",
-        description: "Odpowiem najszybciej jak to możliwe.",
-      });
-      
-      setFormData({ name: "", email: "", phone: "", message: "" });
-    } catch (error) {
-      if (error instanceof z.ZodError) {
-        const newErrors: Record<string, string> = {};
-        error.errors.forEach((err) => {
-          if (err.path[0]) {
-            newErrors[err.path[0].toString()] = err.message;
-          }
-        });
-        setErrors(newErrors);
-      }
-    }
-  };
-
-  const handleChange = (field: string, value: string) => {
-    setFormData(prev => ({ ...prev, [field]: value }));
-    if (errors[field]) {
-      setErrors(prev => ({ ...prev, [field]: "" }));
-    }
-  };
 
   return (
     <section id="contact" className="py-24 bg-background">
@@ -71,67 +16,7 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
-          {/* Contact Form */}
-          <Card className="shadow-soft">
-            <CardHeader>
-              <CardTitle className="text-2xl">Wyślij wiadomość</CardTitle>
-              <CardDescription>Wypełnij formularz, a odezwę się najszybciej jak to możliwe</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div>
-                  <Input
-                    placeholder="Imię i nazwisko"
-                    value={formData.name}
-                    onChange={(e) => handleChange("name", e.target.value)}
-                    className={errors.name ? "border-destructive" : ""}
-                  />
-                  {errors.name && <p className="text-sm text-destructive mt-1">{errors.name}</p>}
-                </div>
-                
-                <div>
-                  <Input
-                    type="email"
-                    placeholder="Email"
-                    value={formData.email}
-                    onChange={(e) => handleChange("email", e.target.value)}
-                    className={errors.email ? "border-destructive" : ""}
-                  />
-                  {errors.email && <p className="text-sm text-destructive mt-1">{errors.email}</p>}
-                </div>
-                
-                <div>
-                  <Input
-                    type="tel"
-                    placeholder="Numer telefonu"
-                    value={formData.phone}
-                    onChange={(e) => handleChange("phone", e.target.value)}
-                    className={errors.phone ? "border-destructive" : ""}
-                  />
-                  {errors.phone && <p className="text-sm text-destructive mt-1">{errors.phone}</p>}
-                </div>
-                
-                <div>
-                  <Textarea
-                    placeholder="Twoja wiadomość..."
-                    rows={5}
-                    value={formData.message}
-                    onChange={(e) => handleChange("message", e.target.value)}
-                    className={errors.message ? "border-destructive" : ""}
-                  />
-                  {errors.message && <p className="text-sm text-destructive mt-1">{errors.message}</p>}
-                </div>
-                
-                <Button type="submit" className="w-full" size="lg">
-                  Wyślij wiadomość
-                </Button>
-              </form>
-            </CardContent>
-          </Card>
-
-          {/* Contact Info */}
-          <div className="space-y-6">
+        <div className="max-w-2xl mx-auto space-y-6">
             <Card className="shadow-soft">
               <CardContent className="pt-6">
                 <div className="flex items-start gap-4">
@@ -141,20 +26,6 @@ const Contact = () => {
                   <div>
                     <h3 className="font-semibold mb-1">Telefon</h3>
                     <p className="text-muted-foreground">+48 603 058 308</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="shadow-soft">
-              <CardContent className="pt-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <Mail className="h-6 w-6 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold mb-1">Email</h3>
-                    <p className="text-muted-foreground">kontakt@massagepapis.pl</p>
                   </div>
                 </div>
               </CardContent>
@@ -192,7 +63,6 @@ const Contact = () => {
                 </div>
               </CardContent>
             </Card>
-          </div>
         </div>
 
         {/* Map */}
