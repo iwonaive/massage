@@ -55,7 +55,7 @@ const MassageFooter = () => {
             <h4 className="font-semibold mb-4">Kontakt</h4>
             <div className="space-y-2 text-muted-foreground mb-6">
               <p>+48 603 058 308</p>
-              <p>Stanisława Żaryna 7 u 3</p>
+              <p>Stanisława Żaryna 7/U3</p>
               <p>02-593 Warszawa</p>
             </div>
             <div className="flex justify-center md:justify-start mt-[5px]">
