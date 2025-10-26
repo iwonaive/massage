@@ -46,7 +46,16 @@ const Navigation = () => {
   };
 
   return (
-    <nav ref={navRef} className="fixed top-0 left-0 right-0 z-50 bg-accent backdrop-blur-md border-b border-accent/80 shadow-soft">
+    <>
+      {/* Backdrop blur overlay for mobile menu */}
+      {mobileMenuOpen && (
+        <div 
+          className="fixed inset-0 bg-background/80 backdrop-blur-sm z-40 md:hidden"
+          onClick={() => setMobileMenuOpen(false)}
+        />
+      )}
+      
+      <nav ref={navRef} className="fixed top-0 left-0 right-0 z-50 bg-accent backdrop-blur-md border-b border-accent/80 shadow-soft">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <button onClick={scrollToTop} className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
@@ -152,6 +161,7 @@ const Navigation = () => {
         )}
       </div>
     </nav>
+    </>
   );
 };
 
