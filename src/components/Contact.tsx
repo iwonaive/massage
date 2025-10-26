@@ -4,7 +4,7 @@ import { Phone, MapPin, Clock } from "lucide-react";
 const Contact = () => {
 
   return (
-    <section id="contact" className="pt-[71px] pb-24 md:py-24 bg-background">
+    <section id="contact" className="pt-[71px] pb-[86px] md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
