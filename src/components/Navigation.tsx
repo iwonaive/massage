@@ -50,7 +50,7 @@ const Navigation = () => {
       {/* Backdrop blur overlay for mobile menu */}
       {mobileMenuOpen && (
         <div 
-          className="fixed inset-0 bg-background/80 backdrop-blur-sm z-40 md:hidden"
+          className="fixed inset-0 bg-background/60 backdrop-blur-[2px] z-40 md:hidden"
           onClick={() => setMobileMenuOpen(false)}
         />
       )}
