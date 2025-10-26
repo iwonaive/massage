@@ -51,7 +51,7 @@ const pricingOptions = [
 
 const Pricing = () => {
   return (
-    <section id="pricing" className="pt-[71px] pb-[86px] md:py-24 bg-gradient-subtle">
+    <section id="pricing" className="pt-[61px] pb-[76px] md:py-24 bg-gradient-subtle">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
