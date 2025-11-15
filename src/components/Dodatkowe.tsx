@@ -44,10 +44,7 @@ const Dodatkowe = () => {
           <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
         </div>
         <div className="max-w-4xl mx-auto">
-          <p className="text-lg text-muted-foreground leading-relaxed mb-8 text-center">
-            Oferuję szeroki wybór masaży dostosowanych do indywidualnych potrzeb każdego klienta.
-          </p>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="space-y-6">
             {massageTypes.map((massage, index) => (
               <div 
                 key={index}
