@@ -55,7 +55,7 @@ const Dodatkowe = () => {
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
         </div>
-        <div className="max-w-4xl mx-auto">
+        <div className="mx-auto" style={{ maxWidth: '926px' }}>
           <div className="space-y-6">
             {massageTypes.map((massage, index) => (
               <div 
