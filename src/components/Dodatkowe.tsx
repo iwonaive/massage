@@ -31,6 +31,18 @@ const Dodatkowe = () => {
     {
       name: "Masaż limfatyczny",
       description: "Masaż limfatyczny to delikatna technika stymulująca przepływ limfy w układzie limfatycznym organizmu. Wykorzystuje rytmiczne, łagodne ruchy, które kierują limfę w stronę węzłów chłonnych. Technika ta skutecznie redukuje obrzęki, wspiera detoksykację i wzmacnia system odpornościowy. Masaż limfatyczny poprawia wygląd skóry, redukuje cellulit i przyspiesza gojenie ran. Jest szczególnie polecany po operacjach, podczas ciąży oraz przy przewlekłych obrzękach. Regularne sesje wspierają naturalną zdolność organizmu do oczyszczania się z toksyn i płynów."
+    },
+    {
+      name: "Masaż prenatalny",
+      description: "Masaż prenatalny to specjalistyczna technika dostosowana do potrzeb kobiet w ciąży. Wykorzystuje bezpieczne pozycje i delikatne techniki, które łagodzą typowe dolegliwości ciążowe jak bóle pleców i obrzęki. Masaż prenatalny redukuje stres, poprawia krążenie i wspiera właściwą pozycję płodu. Pomaga w regulacji hormonów, poprawia jakość snu i zmniejsza lęk przed porodem. Jest bezpieczny po pierwszym trymestrze ciąży i wykonywany przez certyfikowanych terapeutów. Regularne sesje przyczyniają się do zdrowszej ciąży i lepszego samopoczucia przyszłej mamy."
+    },
+    {
+      name: "Kobido",
+      description: "Kobido to starożytna japońska technika masażu twarzy mająca ponad 500 lat tradycji. Pierwotnie zarezerwowana dla japońskiej rodziny cesarskiej, łączy ponad 47 precyzyjnych technik manipulacyjnych. Masaż Kobido stymuluje mięśnie twarzy, poprawia krążenie i aktywuje produkcję kolagenu. Technika ta działa jak naturalny lifting, redukując zmarszczki i poprawiając kontur twarzy. Jest nazywana 'naturalnym faceliftem' ze względu na natychmiastowe efekty odmładzające. Regularne sesje Kobido opóźniają procesy starzenia i przywracają skórze młodzieńczy blask."
+    },
+    {
+      name: "Japoński masaż twarzy",
+      description: "Japoński masaż twarzy to holistyczna technika łącząca elementy shiatsu i drenażu limfatycznego. Koncentruje się na stymulacji punktów akupresurowych i przepływie energii w meridianach twarzy. Technika ta skutecznie redukuje napięcie mięśni mimicznych, eliminuje obrzęki i poprawia koloryt skóry. Masaż stymuluje naturalną regenerację komórek i zwiększa elastyczność skóry. Jest szczególnie skuteczny w redukcji worków pod oczami i poprawie owalu twarzy. Regularne stosowanie zapewnia długotrwałe efekty odmładzające i relaksujące."
     }
   ];
 
