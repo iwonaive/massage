@@ -92,7 +92,7 @@ const Navigation = () => {
               onClick={() => scrollToSection('dodatkowe')}
               className="text-base font-medium text-accent-foreground/90 hover:text-accent-foreground transition-all px-3 py-1.5 rounded hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
-              Dodatkowe
+              Masaże
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
@@ -143,7 +143,7 @@ const Navigation = () => {
               onClick={() => scrollToSection('dodatkowe')}
               className="block w-full text-center px-4 py-2 text-base font-medium text-accent-foreground/90 hover:text-accent-foreground hover:bg-accent/50 rounded transition-all hover:[text-shadow:_0_0_0.5px_currentColor,_0_0_0.5px_currentColor]"
             >
-              Dodatkowe
+              Masaże
             </button>
             <button 
               onClick={() => scrollToSection('contact')}
