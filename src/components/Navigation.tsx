@@ -60,7 +60,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-20">
           <button onClick={scrollToTop} className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
             <div className="bg-accent/50 backdrop-blur-sm p-3 rounded-full shadow-md border-2 border-accent-foreground/20 flex items-center justify-center w-[122px] h-[122px]">
-              <img src={logo} alt="Massage & Therapy Logo" className="h-[105px] w-[105px]" />
+              <img src={logo} alt="Massage & Therapy Logo" className="h-[105px] w-[105px]" width={105} height={105} loading="eager" decoding="async" />
             </div>
             <div className="text-lg font-medium text-accent-foreground text-center">
               Massage & Therapy

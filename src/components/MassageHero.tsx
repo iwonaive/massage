@@ -11,6 +11,10 @@ const MassageHero = () => {
           src={heroImage} 
           alt="Massage therapy background with bamboo and stones" 
           className="w-full h-full object-cover brightness-110 scale-110"
+          width={1920}
+          height={1080}
+          fetchPriority="high"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-accent/40 via-accent/50 to-accent/60" />
       </div>
