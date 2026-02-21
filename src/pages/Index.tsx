@@ -1,23 +1,37 @@
+import { lazy, Suspense } from "react";
 import Navigation from "@/components/Navigation";
 import MassageHero from "@/components/MassageHero";
-import About from "@/components/About";
-import Services from "@/components/Services";
-import Pricing from "@/components/Pricing";
-import Dodatkowe from "@/components/Dodatkowe";
-import Contact from "@/components/Contact";
-import MassageFooter from "@/components/MassageFooter";
+
+const About = lazy(() => import("@/components/About"));
+const Services = lazy(() => import("@/components/Services"));
+const Pricing = lazy(() => import("@/components/Pricing"));
+const Dodatkowe = lazy(() => import("@/components/Dodatkowe"));
+const Contact = lazy(() => import("@/components/Contact"));
+const MassageFooter = lazy(() => import("@/components/MassageFooter"));
 
 const Index = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
       <MassageHero />
-      <About />
-      <Services />
-      <Pricing />
-      <Dodatkowe />
-      <Contact />
-      <MassageFooter />
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <About />
+      </Suspense>
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <Services />
+      </Suspense>
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <Pricing />
+      </Suspense>
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <Dodatkowe />
+      </Suspense>
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <Contact />
+      </Suspense>
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <MassageFooter />
+      </Suspense>
     </div>
   );
 };
