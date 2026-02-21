@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Calendar, ArrowRight } from "lucide-react";
-import heroImage from "@/assets/hero-massage.jpg";
+import heroImage from "@/assets/hero-massage.webp";
 
 const MassageHero = () => {
   return (
@@ -10,7 +10,7 @@ const MassageHero = () => {
         <img 
           src={heroImage} 
           alt="Massage therapy background with bamboo and stones" 
-          className="w-full h-full object-cover brightness-110 scale-110"
+          className="w-full h-full object-cover"
           width={1920}
           height={1080}
           fetchPriority="high"
