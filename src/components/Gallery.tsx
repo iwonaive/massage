@@ -1,5 +1,5 @@
 import { useState, useCallback, useEffect } from 'react';
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
@@ -114,6 +114,9 @@ const Gallery = () => {
 
       <Dialog open={selectedIndex !== null} onOpenChange={() => setSelectedIndex(null)}>
         <DialogContent className="max-w-screen-lg p-0 overflow-hidden bg-black border-none gap-0">
+          <DialogTitle className="sr-only">
+            {selectedIndex !== null ? galleryImages[selectedIndex].alt : 'Galeria zdjęć'}
+          </DialogTitle>
           <div className="relative flex items-center justify-center min-h-[50vw] md:min-h-0">
             {selectedIndex !== null && (
               <img

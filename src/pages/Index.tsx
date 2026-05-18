@@ -6,7 +6,6 @@ import FloatingCTA from "@/components/FloatingCTA";
 const About = lazy(() => import("@/components/About"));
 const Services = lazy(() => import("@/components/Services"));
 const Pricing = lazy(() => import("@/components/Pricing"));
-const Gallery = lazy(() => import("@/components/Gallery"));
 const FAQ = lazy(() => import("@/components/FAQ"));
 const Dodatkowe = lazy(() => import("@/components/Dodatkowe"));
 const Contact = lazy(() => import("@/components/Contact"));
@@ -27,10 +26,7 @@ const Index = () => {
       <Suspense fallback={<div className="min-h-[200px]" />}>
         <Pricing />
       </Suspense>
-      <Suspense fallback={<div className="min-h-[200px]" />}>
-        <Gallery />
-      </Suspense>
-      <Suspense fallback={<div className="min-h-[200px]" />}>
+<Suspense fallback={<div className="min-h-[200px]" />}>
         <FAQ />
       </Suspense>
       <Suspense fallback={<div className="min-h-[200px]" />}>
