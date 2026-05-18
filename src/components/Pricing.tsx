@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const pricingOptions = [
   {
@@ -50,10 +51,18 @@ const pricingOptions = [
 ];
 
 const Pricing = () => {
+  const { ref: headerRef, isVisible: headerVisible } = useScrollAnimation();
+  const { ref: gridRef, isVisible: gridVisible } = useScrollAnimation(0.05);
+
   return (
     <section id="pricing" className="pt-[61px] pb-[76px] md:py-24 bg-gradient-subtle">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
+        <div
+          ref={headerRef}
+          className={`text-center mb-16 transition-all duration-700 ${
+            headerVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+          }`}
+        >
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Cennik
           </h2>
@@ -63,13 +72,16 @@ const Pricing = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+        <div ref={gridRef} className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {pricingOptions.map((option, index) => (
-            <Card 
+            <Card
               key={index}
-              className={`relative border-border hover:shadow-hover transition-all duration-300 hover:-translate-y-1 bg-gradient-card ${
+              className={`relative border-border hover:shadow-hover transition-all duration-700 hover:-translate-y-1 bg-gradient-card ${
                 option.popular ? 'border-primary border-2' : ''
+              } ${
+                gridVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
               }`}
+              style={{ transitionDelay: `${index * 120}ms` }}
             >
               {option.popular && (
                 <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
