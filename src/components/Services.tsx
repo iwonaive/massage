@@ -1,30 +1,30 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Waves, Zap, Activity, Heart, HandMetal, Sparkles } from "lucide-react";
+import { Stethoscope, Feather, Layers, Dumbbell, Droplets, Sparkles } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const services = [
   {
-    icon: Zap,
+    icon: Stethoscope,
     title: "Masaż leczniczy",
     description: "Terapia ukierunkowana na konkretne dolegliwości - bóle kręgosłupa, kontraktury mięśni, urazy sportowe. Sesje 45min, 60min lub 90min.",
   },
   {
-    icon: Waves,
+    icon: Feather,
     title: "Masaż klasyczny i relaksacyjny",
     description: "Profesjonalny masaż całego ciała, który łagodzi napięcie mięśniowe, poprawia krążenie i wspomaga regenerację organizmu.",
   },
   {
-    icon: Activity,
+    icon: Layers,
     title: "Masaż mięśniowo-powięziowy",
     description: "Praca z głębokimi warstwami mięśni i powięzi, skuteczna przy przewlekłych napięciach i bólach.",
   },
   {
-    icon: Heart,
+    icon: Dumbbell,
     title: "Masaż sportowy",
     description: "Dedykowany sportowcom - przygotowanie do wysiłku, regeneracja po treningu, profilaktyka kontuzji. Profesjonalny masaż wraz z bańkami.",
   },
   {
-    icon: HandMetal,
+    icon: Droplets,
     title: "Drenaż limfatyczny",
     description: "Delikatna technika wspierająca naturalny system limfatyczny, redukująca obrzęki i wspierająca detoksykację organizmu.",
   },
